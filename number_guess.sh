@@ -1,5 +1,6 @@
 #!/bin/bash
 # Guess the secret number between 1 and 1000
+# Database: number_guess (table: users)
 # Guess the secret number between 1 and 1000
 
 PSQL="psql --username=freecodecamp --dbname=number_guess -t --no-align -c"
